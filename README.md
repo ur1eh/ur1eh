@@ -52,7 +52,7 @@
 
 <img src="https://raw.githubusercontent.com/YukioSnwoo/Koaly/main/Imagenes/koala/koala-feliz.png" width="72" alt="Koaly logo" />
 
-### [Koaly](https://github.com/YukioSnwoo/Koaly)
+### [Koaly](https://github.com/ur1eh/Koaly)
 
 <img src="https://img.shields.io/badge/status-live-2EA043?style=flat-square" alt="status: live" />
 <img src="https://img.shields.io/badge/team-school_project-13294B?style=flat-square" alt="team school project" />
