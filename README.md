@@ -72,11 +72,11 @@ Multi-branch **point-of-sale & inventory** web app, with admin, manager and cash
 
 ### [ÁGORA](https://github.com/ur1eh/AGORA)
 
-<img src="https://img.shields.io/badge/status-completed-2B59C3?style=flat-square" alt="status: completed" />
-<img src="https://img.shields.io/badge/team-school_project-13294B?style=flat-square" alt="team school project" />
+<img src="https://img.shields.io/badge/version-personal-2B59C3?style=flat-square" alt="version: personal" />
+<img src="https://img.shields.io/badge/origin-team_school_project-13294B?style=flat-square" alt="origin: team school project" />
 
-**Local marketplace** to buy & sell new or used items, matching people by state and city.<br />
-<sub><i>Plataforma de compraventa local de productos nuevos o usados, por estado y municipio.</i></sub>
+**Local marketplace** to buy & sell new or used items, matching people by state and city. My improved version of a team project: new design, private real-time chat and stronger security.<br />
+<sub><i>Plataforma de compraventa local de productos nuevos o usados, por estado y municipio. Mi versión mejorada de un proyecto en equipo: diseño nuevo, chat privado en tiempo real y más seguridad.</i></sub>
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,js,html,css" height="34" alt="Node.js, Express, MySQL, JS, HTML, CSS" />
 
