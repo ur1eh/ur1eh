@@ -70,7 +70,7 @@ Multi-branch **point-of-sale & inventory** web app, with admin, manager and cash
 
 <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f6d2.svg" width="72" alt="ÁGORA logo" />
 
-### [ÁGORA](https://github.com/ur1eh/Proyecto_Integrador-AGORA)
+### [ÁGORA](https://github.com/ur1eh/AGORA)
 
 <img src="https://img.shields.io/badge/status-completed-2B59C3?style=flat-square" alt="status: completed" />
 <img src="https://img.shields.io/badge/team-school_project-13294B?style=flat-square" alt="team school project" />
@@ -80,7 +80,7 @@ Multi-branch **point-of-sale & inventory** web app, with admin, manager and cash
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,js,html,css" height="34" alt="Node.js, Express, MySQL, JS, HTML, CSS" />
 
-<a href="https://github.com/ur1eh/Proyecto_Integrador-AGORA"><img src="https://img.shields.io/badge/Repo-0A1931?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
+<a href="https://github.com/ur1eh/AGORA"><img src="https://img.shields.io/badge/Repo-0A1931?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
 
 </td>
 </tr>
