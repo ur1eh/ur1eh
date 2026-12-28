@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=4169E1&center=true&vCenter=true&width=600&lines=3rd-semester+student+%C2%B7+estudiante+de+3er+semestre;Vibe+coder+%E2%80%94+building+with+Claude;Currently+brewing%3A+Koaly+%26+%C3%81GORA;Fueled+by+specialty+coffee" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=4169E1&center=true&vCenter=true&width=600&lines=3rd-semester+student+%C2%B7+estudiante+de+3er+semestre;Vibe+coder+%E2%80%94+building+with+Claude;Currently+brewing%3A+Koaly%2C+%C3%81GORA+%26+The+Last+Seed;Fueled+by+specialty+coffee" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -81,6 +81,26 @@ Multi-branch **point-of-sale & inventory** web app, with admin, manager and cash
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,js,html,css" height="34" alt="Node.js, Express, MySQL, JS, HTML, CSS" />
 
 <a href="https://github.com/ur1eh/AGORA"><img src="https://img.shields.io/badge/Repo-0A1931?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center">
+
+<img src="https://raw.githubusercontent.com/ur1eh/The-Last-Seed/main/instalador/icono.png" width="72" alt="The Last Seed logo" />
+
+### [The Last Seed](https://github.com/ur1eh/The-Last-Seed)
+
+<img src="https://img.shields.io/badge/version-personal-2B59C3?style=flat-square" alt="version: personal" />
+<img src="https://img.shields.io/badge/origin-team_school_project-13294B?style=flat-square" alt="origin: team school project" />
+
+**Educational 2D game** about protecting the forest, with three levels. My improved version of a team project: playable in the browser, Windows & Mac installers, new music and bug fixes.<br />
+<sub><i>Videojuego educativo en 2D sobre cuidar el bosque, con tres niveles. Mi versión mejorada de un proyecto en equipo: se juega en el navegador, con instaladores para Windows y Mac, música nueva y errores corregidos.</i></sub>
+
+<img src="https://skillicons.dev/icons?i=python" height="34" alt="Python" />
+
+<a href="https://ur1eh.github.io/The-Last-Seed/"><img src="https://img.shields.io/badge/Play_now-4169E1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play now" /></a>
+<a href="https://github.com/ur1eh/The-Last-Seed"><img src="https://img.shields.io/badge/Repo-0A1931?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
 
 </td>
 </tr>
