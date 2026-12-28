@@ -63,7 +63,7 @@ Multi-branch **point-of-sale & inventory** web app, with admin, manager and cash
 <img src="https://skillicons.dev/icons?i=php,mysql,js,html,css" height="34" alt="PHP, MySQL, JS, HTML, CSS" />
 
 <a href="https://koalicius.com"><img src="https://img.shields.io/badge/Live_demo-4169E1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
-<a href="https://github.com/YukioSnwoo/Koaly"><img src="https://img.shields.io/badge/Repo-0A1931?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
+<a href="https://github.com/ur1eh/Koaly"><img src="https://img.shields.io/badge/Repo-0A1931?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
 
 </td>
 <td width="50%" valign="top" align="center">
